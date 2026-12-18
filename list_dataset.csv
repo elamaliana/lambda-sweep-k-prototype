@@ -1,0 +1,15 @@
+"id","source","uci_id","pkg","item","path","label","drop","num_cols","cat_cols","n_expected"
+"penguins","rdatasets",NA,"datasets","penguins",NA,"species","year","","",NA
+"heart_mldata","rdatasets",NA,"MLDataR","heartdisease",NA,"HeartDisease","","","",NA
+"heart_cleveland","rdatasets",NA,"CardioDataSets","heartdisease_tbl_df",NA,"HeartDisease","","","",NA
+"mpg","rdatasets",NA,"ggplot2","mpg",NA,"class","model","","",NA
+"cars93","rdatasets",NA,"MASS","Cars93",NA,"Type","Manufacturer,Model,Make,Min.Price,Max.Price","","",NA
+"salaries","rdatasets",NA,"carData","Salaries",NA,"rank","","","",NA
+"chile","rdatasets",NA,"carData","Chile",NA,"vote","","","",NA
+"wage","rdatasets",NA,"ISLR","Wage",NA,"education","logwage,region","","",NA
+"cps1985","rdatasets",NA,"AER","CPS1985",NA,"occupation","","","",NA
+"hsb2","rdatasets",NA,"openintro","hsb2",NA,"prog","id","","",NA
+"german_credit","uci","144",NA,NA,NA,"class","","Attribute2,Attribute5,Attribute8,Attribute11,Attribute13,Attribute16,Attribute18","Attribute1,Attribute3,Attribute4,Attribute6,Attribute7,Attribute9,Attribute10,Attribute12,Attribute14,Attribute15,Attribute17,Attribute19,Attribute20",1000
+"australian_credit","uci","143",NA,NA,NA,"A15","","A2,A3,A7,A10,A13,A14","A1,A4,A5,A6,A8,A9,A11,A12",690
+"credit_approval","uci","27",NA,NA,NA,"A16","","A2,A3,A8,A11,A14,A15","A1,A4,A5,A6,A7,A9,A10,A12,A13",690
+"obesity","uci","544",NA,NA,NA,"NObeyesdad","","Age,Height,Weight,FCVC,NCP,CH2O,FAF,TUE","Gender,family_history_with_overweight,FAVC,CAEC,SMOKE,SCC,CALC,MTRANS",2111
